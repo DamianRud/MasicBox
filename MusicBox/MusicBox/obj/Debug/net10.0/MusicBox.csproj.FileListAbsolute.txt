@@ -1,0 +1,14 @@
+C:\Users\opilane\source\repos\MusicBox\MusicBox\bin\Debug\net10.0\MusicBox.exe
+C:\Users\opilane\source\repos\MusicBox\MusicBox\bin\Debug\net10.0\MusicBox.deps.json
+C:\Users\opilane\source\repos\MusicBox\MusicBox\bin\Debug\net10.0\MusicBox.runtimeconfig.json
+C:\Users\opilane\source\repos\MusicBox\MusicBox\bin\Debug\net10.0\MusicBox.dll
+C:\Users\opilane\source\repos\MusicBox\MusicBox\bin\Debug\net10.0\MusicBox.pdb
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.AssemblyInfo.cs
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.dll
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\refint\MusicBox.dll
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.pdb
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\MusicBox.genruntimeconfig.cache
+C:\Users\opilane\source\repos\MusicBox\MusicBox\obj\Debug\net10.0\ref\MusicBox.dll
